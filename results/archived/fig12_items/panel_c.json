@@ -1,0 +1,63 @@
+{
+ "stages": [
+  "attempted",
+  "valid",
+  "solver checked",
+  "target matched",
+  "selected",
+  "measured"
+ ],
+ "reached": {
+  "attempted": 3000,
+  "valid": 779,
+  "solver checked": 186,
+  "target matched": 35,
+  "selected": 4,
+  "measured": 0
+ },
+ "exclusions": {
+  "screened out": {
+   "stage": "valid",
+   "count": 593,
+   "item": "c_excluded_screened_out.png"
+  },
+  "not spanning": {
+   "stage": "attempted",
+   "count": 544,
+   "item": "c_excluded_not_spanning.png"
+  },
+  "below width bound": {
+   "stage": "attempted",
+   "count": 1238,
+   "item": "c_excluded_below_width_bound.png"
+  },
+  "off target": {
+   "stage": "solver checked",
+   "count": 151,
+   "item": "c_excluded_off_target.png"
+  },
+  "floating part": {
+   "stage": "attempted",
+   "count": 439,
+   "item": "c_excluded_floating_part.png"
+  },
+  "beyond selection size": {
+   "stage": "target matched",
+   "count": 29,
+   "item": "c_excluded_beyond_selection_size.png"
+  },
+  "near duplicate": {
+   "stage": "target matched",
+   "count": 2,
+   "item": "c_excluded_near_duplicate.png"
+  }
+ },
+ "target": 0.132149172209306,
+ "tolerance": 0.1,
+ "screen": 0.3,
+ "dup": 0.75,
+ "k_select": 4,
+ "n_selected": 4,
+ "n_distinct": 33,
+ "selection_rule": "lightest matched first; near duplicates excluded; first k distinct"
+}

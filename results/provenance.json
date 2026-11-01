@@ -1,0 +1,50 @@
+{
+  "manuscript": "Review AI Metamaterials _10282026.docx",
+  "manuscript_sha256": "b2add7286fd2de947717a68d55bcebfbc19b9426076f1a651304238997162bf1",
+  "data_kind": "synthetic illustrative computations; no experimental data",
+  "figures": [
+    {
+      "figure": 2,
+      "source_notebook_sha256": "3ed214bcee9e6e82cf54ca4dbfa886f5079d9196f143db482e34046ba6fee0e7",
+      "notebook": "figures/figure2.ipynb",
+      "archived_results": "results/archived/fig2_items"
+    },
+    {
+      "figure": 4,
+      "source_notebook_sha256": "337f9361913b86597285347cbf6bbb21e542479d1652396933b9630b44b4544e",
+      "notebook": "figures/figure4.ipynb",
+      "archived_results": "results/archived/fig4_items"
+    },
+    {
+      "figure": 6,
+      "source_notebook_sha256": "18b6f287110de51ee5bdb098c73625ae21ed110cb15838d7ed18885cf1649d60",
+      "notebook": "figures/figure6.ipynb",
+      "archived_results": "results/archived/fig6_items"
+    },
+    {
+      "figure": 10,
+      "source_notebook_sha256": "55f42dcc3755f4bc53a202f6d345e1d786f83775c7dcb57e0e7e77069d517d71",
+      "notebook": "figures/figure10.ipynb",
+      "archived_results": "results/archived/fig10_items"
+    },
+    {
+      "figure": 12,
+      "source_notebook_sha256": "d670ad284de5b2f6b12e30cc99fce91b32cad8edf6000e92f68eba7a6a745fc5",
+      "notebook": "figures/figure12.ipynb",
+      "archived_results": "results/archived/fig12_items"
+    },
+    {
+      "figure": 13,
+      "source_notebook_sha256": "d158f4321ccb336cfdabcd831db2f8f507b170852b858c1d2322d1f0f8ccbf0e",
+      "notebook": "figures/figure13.ipynb",
+      "archived_results": "results/archived/fig13_items"
+    }
+  ],
+  "publication_copy_changes": [
+    "Notebook narrative and metadata normalized for publication",
+    "Scientific algorithms and seeds retained",
+    "Portable output paths and font fallback",
+    "Additional machine-readable exports"
+  ],
+  "supplemental_data": "Verification-rerun exports; see results/verification.json"
+}

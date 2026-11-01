@@ -1,0 +1,14 @@
+{
+  "training": {
+    "seconds": 12.436931133270264,
+    "solver_calls": 300
+  },
+  "proposals": {
+    "seconds": 2.1838090419769287,
+    "count": 3000
+  },
+  "verification": {
+    "seconds": 7.409877777099609,
+    "solver_calls": 186
+  }
+}

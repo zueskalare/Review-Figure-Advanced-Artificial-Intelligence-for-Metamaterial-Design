@@ -1,0 +1,79 @@
+{
+  "scope": "Synthetic illustrations, not experimental measurements or a matched-budget ranking.",
+  "figure_2": {
+    "reference_regions": 3,
+    "search_regions_reached": [
+      1,
+      2,
+      3
+    ],
+    "attempts": 20,
+    "accepted": 18,
+    "distinct_groups": 5,
+    "reference_coverage": 0.7934368590682684
+  },
+  "figure_10": {
+    "units": "MPa for stress; mm for radius",
+    "data_kind": "virtual tests",
+    "initial_radius_mm": 0.3633033918538562,
+    "discrepancies": {
+      "design_agreement": 0.09181145983558742,
+      "prediction_error": 0.48817050170694387,
+      "realised_target_error": 0.3434860462661364
+    },
+    "virtual_repeats": 6,
+    "feedback_designs": 3
+  },
+  "figure_12": {
+    "reached": {
+      "attempted": 3000,
+      "valid": 779,
+      "solver checked": 186,
+      "target matched": 35,
+      "selected": 4,
+      "measured": 0
+    },
+    "distinct": 33,
+    "valid_share_of_attempts": 0.25966666666666666,
+    "target_match_share_of_checked": 0.1881720430107527,
+    "reference_coverage": 0.8033333333333333,
+    "experimental_measurements": 0
+  },
+  "figure_13": {
+    "tolerance": 0.05,
+    "direct_target": 0.08,
+    "direct_calls_per_start": [
+      17,
+      15
+    ],
+    "direct_errors": [
+      0.004135439252650919,
+      0.04779665381293208
+    ],
+    "surrogate_initial_labels": 10,
+    "surrogate_total_calls": 32,
+    "surrogate_best_error": 0.012504492104055576,
+    "conditional_training_labels": 500,
+    "conditional_verification_calls": 48,
+    "conditional_targets": [
+      {
+        "target": 0.08,
+        "attempts": 16,
+        "matched": 4,
+        "distinct": 4
+      },
+      {
+        "target": 0.13,
+        "attempts": 16,
+        "matched": 4,
+        "distinct": 3
+      },
+      {
+        "target": 0.2,
+        "attempts": 16,
+        "matched": 4,
+        "distinct": 3
+      }
+    ]
+  }
+}

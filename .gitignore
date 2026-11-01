@@ -1,0 +1,10 @@
+# Local environments and regenerated outputs
+.venv/
+outputs/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+~$*
+*.log
