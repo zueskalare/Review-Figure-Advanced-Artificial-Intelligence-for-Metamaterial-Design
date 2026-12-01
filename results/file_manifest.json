@@ -18,13 +18,13 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1083,
-      "sha256": "b3f67f1a5a98423ad2836f1402f288afebf2317132d8fb8f822aa6b71579e27e"
+      "bytes": 1157,
+      "sha256": "3168811cc20e6e6c90903f47cffce13925652d251707e81a3edb4245083445a6"
     },
     {
       "path": "README.md",
-      "bytes": 5339,
-      "sha256": "cb1e0eed7d08778016dd70628084d486dccc0eb8d98984df7b8be8ba48a20e03"
+      "bytes": 5689,
+      "sha256": "4aebe3279bb664b18a6b2ea6926eb6323a3a917d8d9235d34010a4e50e025ea8"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -33,13 +33,13 @@
     },
     {
       "path": "docs/DATA_DICTIONARY.md",
-      "bytes": 5114,
-      "sha256": "ea9f425d8f3b2566cf77d56519fa9ac009d3ee8a97a17d8ff7e809e34af857d8"
+      "bytes": 5899,
+      "sha256": "565ae3273ea446ffe776f03d86472b07cd302af272efab238f36d1642f4a4a69"
     },
     {
       "path": "docs/MANUSCRIPT_MAP.md",
-      "bytes": 4108,
-      "sha256": "83be41bc9fed5af100959bb05b6e1d13213a4f181cfa83d6e428972c5a8ec64a"
+      "bytes": 4635,
+      "sha256": "78bfdd49af363cd3a47b62f8b842cb9225d9788aa6483955d77a5fde8e0d738a"
     },
     {
       "path": "docs/RELEASING.md",
@@ -145,6 +145,31 @@
       "path": "licenses/Tabler-Icons-MIT.txt",
       "bytes": 1073,
       "sha256": "b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db"
+    },
+    {
+      "path": "literature_evidence/README.md",
+      "bytes": 2777,
+      "sha256": "c7cd9e72b4146b4cd0769a55e00a3580008bfbc3b6390b24abfd1990ff36199d"
+    },
+    {
+      "path": "literature_evidence/reference_metadata.csv",
+      "bytes": 103504,
+      "sha256": "ba051b35d3085bedcaf1a3f515db36a6212029e3b6a260d429d6707341a56a57"
+    },
+    {
+      "path": "literature_evidence/table5_fields_with_sources.csv",
+      "bytes": 17732,
+      "sha256": "2f638e8bb613d6f7ce46d124bed5b7ac83c549ad32ff87905e90e7a6bc973fc3"
+    },
+    {
+      "path": "literature_evidence/table6_fields_with_sources.csv",
+      "bytes": 29027,
+      "sha256": "b4cd67020937d4cb962eed763b8a20b5533eb8e0126ea36a36c4b54e36baf69e"
+    },
+    {
+      "path": "literature_evidence/table7_fields_with_sources.csv",
+      "bytes": 34521,
+      "sha256": "4f2b625a3c35d0ef5b17abebd9eb066179b78560cb7ca2d17a4dab53ae54713a"
     },
     {
       "path": "results/archived/fig10_items/a_asbuilt_ct.png",

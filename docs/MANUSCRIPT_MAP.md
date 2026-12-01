@@ -23,3 +23,7 @@ Figure 13 uses four strut-group widths in `[0, 0.12]`; groups below width 0.025 
 The section discusses choosing and combining prediction, search, generation and coordination based on task and resources. Figures 12 and 13 support its candidate-accounting and workflow examples. `scripts/summarize.py` produces `results/section_10_1_summary.json` directly from the archived records, making their denominators and budgets inspectable.
 
 The section's comparisons of literature methods in Tables 6 and 7 remain literature assessments. Figure 14 is a conceptual overview of operations. Neither those tables nor the conceptual overview is an additional numerical benchmark implemented by this repository. No pooled ranking, universal selection rule or amortization break-even point is inferred from the released runs.
+
+## Tables 5–7 and Supplementary Note 1
+
+The files in `literature_evidence/` make these literature assessments checkable. For each entry of Tables 5, 6 and 7 they give the coded value, the version of the source that was read, the page, figure or table that supports it and a short supporting quotation. `reference_metadata.csv` lists the cited references with the publication type, year, application domain and citing sections from which Supplementary Tables 1–4 are computed. The sources themselves are not redistributed.

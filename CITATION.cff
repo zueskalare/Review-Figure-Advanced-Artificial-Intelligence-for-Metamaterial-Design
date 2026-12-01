@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the accompanying manuscript and the archived repository version used in your work."
 type: software
 title: "Advanced Artificial Intelligence for Metamaterial Design: From Generative Latent Models to Agentic Co-Design"
-abstract: "Code and synthetic data for illustrative computations in Figures 2, 4, 6, 10, 12 and 13 and Section 10.1 of the accompanying review. No experimental data were generated."
+abstract: "Code and synthetic data for illustrative computations in Figures 2, 4, 6, 10, 12 and 13 and Section 10.1 of the accompanying review, with literature evidence files for Tables 5–7 and Supplementary Note 1. No experimental data were generated."
 authors:
   - family-names: "Tian"
     given-names: "Jie"

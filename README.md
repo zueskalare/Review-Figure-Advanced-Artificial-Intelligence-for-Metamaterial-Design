@@ -1,6 +1,6 @@
 # Advanced Artificial Intelligence for Metamaterial Design: From Generative Latent Models to Agentic Co-Design
 
-Code and generated data accompanying the illustrative computations in **Figures 2, 4, 6, 10, 12 and 13**, including the computational examples discussed in **Section 10.1, “Choosing and combining AI methods.”** The manuscript version used to prepare this repository is `Review AI Metamaterials _10282026.docx`.
+Code and generated data accompanying the illustrative computations in **Figures 2, 4, 6, 10, 12 and 13**, including the computational examples discussed in **Section 10.1, “Choosing and combining AI methods.”** The manuscript version used to prepare this repository is `Review AI Metamaterials _10282026.docx`. The repository also holds the literature evidence files behind Tables 5–7 and Supplementary Note 1.
 
 These are constructed numerical examples. **No new experimental data were generated.** In Figure 10, names such as `measured`, `printed`, `CT` and `as_built` refer to simulated process deviations and virtual tests. The workflows in Figure 13 illustrate distinct computational operations; their traces do not establish an empirical ranking or a numerical break-even point.
 
@@ -38,7 +38,7 @@ The runner executes each figure in a separate process. Results and logs go to `o
 | Figure 13 | [figure13.ipynb](figures/figure13.ipynb) | [fig13_items](results/archived/fig13_items) | Direct optimization, surrogate-assisted search and reusable conditional proposals |
 | Section 10.1 | [summarize.py](scripts/summarize.py) | [section_10_1_summary.json](results/section_10_1_summary.json) | Reports the supporting counts and traces, with separate budgets and denominators |
 
-Section 10.1 also refers to the conceptual overview in Figure 14 and to literature evidence in Tables 6–7. This repository covers the six figures named in the data-availability declaration; it does not reproduce the cited studies or treat the overview as another benchmark. See [the scope map](docs/MANUSCRIPT_MAP.md).
+Section 10.1 also refers to the conceptual overview in Figure 14 and to literature evidence in Tables 6–7. This repository covers the six figures named in the data-availability declaration and records, in [literature_evidence](literature_evidence/), where each entry of Tables 5–7 is supported in its source; it does not reproduce the cited studies or treat the overview as another benchmark. See [the scope map](docs/MANUSCRIPT_MAP.md).
 
 ## Contents
 
@@ -46,6 +46,7 @@ Section 10.1 also refers to the conceptual overview in Figure 14 and to literatu
 - `results/archived/`: preserved numerical outputs, model files and rendering assets from the manuscript computations.
 - `results/supplemental/`: additional machine-readable exports from the verification rerun, identified separately from the archived results.
 - `results/file_manifest.json`: SHA-256 checksums for the distributed files.
+- `literature_evidence/`: metadata for the cited references and the coded entries of Tables 5–7 with their source locations.
 - `scripts/`: execution, validation, summary and comparison utilities.
 - `environment.yml` and `environment/tested_versions.json`: installation recipe and the environment used for verification.
 - `docs/`: data dictionary, methodological scope, reproduction and release instructions.
@@ -59,5 +60,3 @@ Use [CITATION.cff](CITATION.cff) for the manuscript author list and repository c
 ## Licensing
 
 Licensing for the authors’ code, generated data and figures is **undecided**. No project-wide license has been assigned. The bundled Tabler icons retain their MIT license; external numerical packages retain their own licenses. See [third-party notices](THIRD_PARTY_NOTICES.md).
-# Advanced-Artificial-Intelligence-for-Metamaterial-Design
-# Advanced-Artificial-Intelligence-for-Metamaterial-Design
