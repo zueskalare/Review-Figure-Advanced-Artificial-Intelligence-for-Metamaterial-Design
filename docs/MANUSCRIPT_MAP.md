@@ -1,6 +1,6 @@
 # Relation to the manuscript
 
-This map follows `Review AI Metamaterials _10282026.docx`, including its data-availability declaration and Section 10.1. The full manuscript and literature source files are not redistributed here.
+This map follows `Review AI Metamaterials _10282026.docx`, including its data-availability declaration and Section 10.1. The full manuscript and literature source files are not redistributed here. The Supporting Information is in `supporting_information/`.
 
 ## Figures 2, 4 and 6
 
