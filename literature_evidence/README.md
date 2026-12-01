@@ -15,8 +15,9 @@ These files support the literature assessments of the review: the reference list
 
 | Column | Meaning |
 | --- | --- |
-| `reference_number` | Number in the reference list of the submitted manuscript; `added in revision` marks the eleven references added in revision |
-| `reference` | The reference as cited |
+| `reference_number` | Number in the reference list of the revised manuscript |
+| `reference_number_submitted` | Number in the submitted manuscript; `added in revision` marks the eleven references added in revision |
+| `reference` | The reference as printed in the revised reference list |
 | `publication_type` | Journal article, conference paper, preprint or technical report |
 | `publication_year` | Year given in the reference |
 | `application_domain` | One of six categories, assigned from the title, the abstract and the context of citation |
@@ -27,11 +28,12 @@ These files support the literature assessments of the review: the reference list
 | Column | Meaning |
 | --- | --- |
 | `table` | Table of the manuscript |
-| `reference_number` | Number of the study in the reference list of the submitted manuscript |
+| `reference_number` | Number of the study in the reference list of the revised manuscript |
+| `reference_number_submitted` | Number of the study in the submitted manuscript |
 | `source_title` | Title of the source |
 | `source_version_checked` | Version of the source that was read |
 | `table_field` | Column of the table |
-| `coded_value` | The entry as it stands in the revised table |
+| `coded_value` | The entry as it stands in the revised table, with reference numbers of the revised manuscript |
 | `source_location` | Page of the PDF of that version, with the section, figure or table; several locations are separated by ` \| ` |
 | `supporting_quote` | Short verbatim excerpts that locate the supporting passage, separated by ` \| ` |
 
