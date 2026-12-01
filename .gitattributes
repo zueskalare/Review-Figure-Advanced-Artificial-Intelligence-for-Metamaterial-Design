@@ -8,4 +8,7 @@
 *.png binary
 *.jpeg binary
 *.pptx binary
+*.docx binary
+*.pdf binary
+*.csl text eol=lf
 *.vtp binary

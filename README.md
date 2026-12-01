@@ -47,6 +47,8 @@ Section 10.1 also refers to the conceptual overview in Figure 14 and to literatu
 - `results/supplemental/`: additional machine-readable exports from the verification rerun, identified separately from the archived results.
 - `results/file_manifest.json`: SHA-256 checksums for the distributed files.
 - `literature_evidence/`: metadata for the cited references and the coded entries of Tables 5–7 with their source locations.
+- `supporting_information/`: the Supporting Information document and Supplementary Figure 1.
+- `citation_style/`: the citation style file used for the reference list of the revised manuscript.
 - `scripts/`: execution, validation, summary and comparison utilities.
 - `environment.yml` and `environment/tested_versions.json`: installation recipe and the environment used for verification.
 - `docs/`: data dictionary, methodological scope, reproduction and release instructions.

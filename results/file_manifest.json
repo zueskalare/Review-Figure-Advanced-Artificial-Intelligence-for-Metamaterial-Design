@@ -3,8 +3,8 @@
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 165,
-      "sha256": "ea27d4daaf0cf0d9d6582cf1b9764f52b5a020ee23b444a68e62e6c12f892f96"
+      "bytes": 210,
+      "sha256": "c1d17b3edc0acb31b6275417a010cf73f133942455a9db64a625475399211146"
     },
     {
       "path": ".github/workflows/validate.yml",
@@ -23,13 +23,23 @@
     },
     {
       "path": "README.md",
-      "bytes": 5689,
-      "sha256": "4aebe3279bb664b18a6b2ea6926eb6323a3a917d8d9235d34010a4e50e025ea8"
+      "bytes": 5882,
+      "sha256": "98e7ea100998ffba3d85640f32109f7ac57096c4ddf4e1c02eae428965f04be3"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 1065,
-      "sha256": "1fdace6680eaf9c16b8ad5cbcdf6f11905f027cb39bc7358c1e833d6bf883836"
+      "bytes": 1507,
+      "sha256": "ccb606503b72e2e48cb964aa76dfdbb856bc15a8d7ac229aa2c3d488a3b31d07"
+    },
+    {
+      "path": "citation_style/README.md",
+      "bytes": 873,
+      "sha256": "fca9fcea1e7231cee549b468035e513f92757b81f8bc27020418d6a104130dd0"
+    },
+    {
+      "path": "citation_style/advanced-science-revision.csl",
+      "bytes": 6764,
+      "sha256": "f1f7d6489f2b535dc9123252ef413c822abd95d4a2333fb5340f1f1ac6aeec2b"
     },
     {
       "path": "docs/DATA_DICTIONARY.md",
@@ -38,8 +48,8 @@
     },
     {
       "path": "docs/MANUSCRIPT_MAP.md",
-      "bytes": 4635,
-      "sha256": "78bfdd49af363cd3a47b62f8b842cb9225d9788aa6483955d77a5fde8e0d738a"
+      "bytes": 4695,
+      "sha256": "cf6a64db1992f8893fd55e97073103a92519c14031df2b0f023e7e9f1ad0812e"
     },
     {
       "path": "docs/RELEASING.md",
@@ -1345,6 +1355,26 @@
       "path": "scripts/validate.py",
       "bytes": 7105,
       "sha256": "847d2b2a41dab772033ae3f8bd508924f5a60c25722c64cf0f70b333875854fa"
+    },
+    {
+      "path": "supporting_information/README.md",
+      "bytes": 664,
+      "sha256": "a4b5ae323d3883db774252649669da1ae8f4047a27046c4e10603fbefd453a23"
+    },
+    {
+      "path": "supporting_information/Supplementary_Fig1_selection_flow.pdf",
+      "bytes": 87222,
+      "sha256": "7a742985058a2111cfc8e01fb76051f2d61965b7d663f9a96525e59d605c2394"
+    },
+    {
+      "path": "supporting_information/Supplementary_Fig1_selection_flow.png",
+      "bytes": 358117,
+      "sha256": "70b3d5f9f42d22166f1307aa308164c342213d4bb86400deecbf060b543e6eae"
+    },
+    {
+      "path": "supporting_information/Supporting_Information.docx",
+      "bytes": 332003,
+      "sha256": "446f4791b27abf354560135c2810ce2075a69c9b515aaaa246b381c1e6d27985"
     }
   ]
 }
