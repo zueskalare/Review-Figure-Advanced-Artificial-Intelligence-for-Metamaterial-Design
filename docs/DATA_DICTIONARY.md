@@ -1,6 +1,6 @@
 # Data dictionary
 
-All arrays and tables in this repository are synthetic computational data. JSON files use explicit field names; NumPy files load with `numpy.load(path, allow_pickle=False)`. Coordinates and response normalization follow the notebook parameters. Supplemental files are exports from the verification rerun; archived files are retained from the original available computations.
+All arrays and tables under `results/` are synthetic computational data. The literature evidence files are described at the end of this page. JSON files use explicit field names; NumPy files load with `numpy.load(path, allow_pickle=False)`. Coordinates and response normalization follow the notebook parameters. Supplemental files are exports from the verification rerun; archived files are retained from the original available computations.
 
 | Figure | Archived files | Contents and units |
 | --- | --- | --- |
@@ -39,3 +39,7 @@ Rendering PNGs and final JPEG previews are derived visualizations. `icons.json` 
 | 13 | `conditional_training.npz`, `conditional_model.json` | Training widths/labels, conditioning statistics and VAE weights |
 
 Figure 12 occupancy arrays are continuous anti-aliased densities in `[0,1]`; validity and overlap use a 0.5 binary threshold. Row zero is the top of each pixel cell. Figure 13 `u` values are unit-box coordinates; physical normalized widths are `0.12*u`. Some archived coordinates and error arrays are rounded for plotting. Re-evaluating a rounded coordinate can change a pixel boundary or a threshold decision; retain full-precision supplemental arrays for new analyses.
+
+## Literature evidence files
+
+The CSV files in `literature_evidence/` are records about published studies. `reference_metadata.csv` has one row per cited reference: `reference_number`, `reference`, `publication_type`, `publication_year`, `application_domain` and `sections_citing`. The three `tableN_fields_with_sources.csv` files have one row per entry of Tables 5, 6 and 7: `table`, `reference_number`, `source_title`, `source_version_checked`, `table_field`, `coded_value`, `source_location` and `supporting_quote`. Page numbers in `source_location` count pages of the PDF of the version named in `source_version_checked`. See [the folder README](../literature_evidence/README.md) for the full column definitions.
